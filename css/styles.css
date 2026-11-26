@@ -985,3 +985,17 @@ html.embed .legenda__cor { width: 11px; height: 11px; }
 html.embed .rosa3d { left: auto; right: 8px; bottom: 8px; top: auto; width: 48px; height: 48px; }
 html.embed .busca { top: 8px; left: 8px; }
 html.embed .controles { top: 8px; right: 8px; }
+
+/* ===== Obras: como o cliente acompanha (antes e depois) ===== */
+.obras { background: #fff; }
+.evol-grade { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.evol { margin: 0; }
+.evol__par { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 22px rgba(24, 56, 39, .14); }
+.evol__foto { position: relative; aspect-ratio: 4 / 3; background: #e9e4d6; }
+.evol__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.evol__rot { position: absolute; top: 10px; left: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(24, 56, 39, .86); color: var(--marfim); font-size: .68rem; font-weight: 700; letter-spacing: .1em; }
+.evol__rot--d { background: var(--dourado); color: var(--verde); }
+.evol figcaption { margin-top: 10px; font-family: var(--fonte-titulo); font-size: 1.12rem; font-weight: 700; color: var(--verde); }
+.obras__cta { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+.obras__nota { margin: 0; color: var(--texto-suave); max-width: 46ch; }
+@media (max-width: 760px) { .evol-grade { grid-template-columns: 1fr; gap: 20px; } .obras__cta .btn { width: 100%; justify-content: center; } }

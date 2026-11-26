@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/styles.css?v=20261001a">
+  <link rel="stylesheet" href="css/styles.css?v=20261126a">
 
   <!-- Planta 3D: Three.js (r160) pelo CDN jsDelivr, sem build. Sem WebGL, ou com ?2d=1, fica o mapa SVG. -->
   <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js" crossorigin>
@@ -60,6 +60,7 @@
       <a href="#guia">Mapa-guia</a>
       <a href="#veja-do-alto">Vídeo 360°</a>
       <a href="#pronto">Fotos</a>
+      <a href="#obras">Obras</a>
       <a href="#como-chegar">Como chegar</a>
     </nav>
     <a class="topo__cta so-pc-flex" href="#mapa">Ver o mapa</a>
@@ -366,6 +367,51 @@
           <figure class="card-foto"><img src="assets/fotos/aerea-3.jpg" alt="Vista aérea das glebas e ruas" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Glebas e ruas vistas do alto</figcaption></figure>
           <figure class="card-foto"><img src="assets/fotos/aerea-4.jpg" alt="Vista aérea com a área de preservação ao fundo" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Área de preservação ao fundo</figcaption></figure>
           <figure class="card-foto"><img src="assets/fotos/aerea-5.jpg" alt="Vista geral do imóvel" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Vista geral do imóvel</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== OBRAS: COMO O CLIENTE ACOMPANHA ===================== -->
+    <section class="secao obras" id="obras" aria-labelledby="obras-titulo">
+      <div class="secao__inner">
+        <p class="secao__sobre">Obras</p>
+        <h2 class="secao__titulo" id="obras-titulo">Veja como o cliente do Haras acompanha as obras</h2>
+        <p class="secao__texto">Quem é cliente do Haras recebe o News Haras: uma revista feita para ele, com fotos de antes e depois de cada obra, registradas pelo engenheiro que fiscaliza os trabalhos. Veja um pouco dessa evolução.</p>
+
+        <div class="evol-grade">
+          <figure class="evol">
+            <div class="evol__par">
+              <div class="evol__foto"><img src="assets/evolucao/salao-antes.jpg" alt="Clube-salão de festas: antes" loading="lazy"><span class="evol__rot">ANTES</span></div>
+              <div class="evol__foto"><img src="assets/evolucao/salao-depois.jpg" alt="Clube-salão de festas: depois" loading="lazy"><span class="evol__rot evol__rot--d">DEPOIS</span></div>
+            </div>
+            <figcaption>Clube-salão de festas</figcaption>
+          </figure>
+          <figure class="evol">
+            <div class="evol__par">
+              <div class="evol__foto"><img src="assets/evolucao/portaria-antes.jpg" alt="Portaria: antes" loading="lazy"><span class="evol__rot">ANTES</span></div>
+              <div class="evol__foto"><img src="assets/evolucao/portaria-depois.jpg" alt="Portaria: depois" loading="lazy"><span class="evol__rot evol__rot--d">DEPOIS</span></div>
+            </div>
+            <figcaption>Portaria</figcaption>
+          </figure>
+          <figure class="evol">
+            <div class="evol__par">
+              <div class="evol__foto"><img src="assets/evolucao/quiosque-antes.jpg" alt="Quiosques: antes" loading="lazy"><span class="evol__rot">ANTES</span></div>
+              <div class="evol__foto"><img src="assets/evolucao/quiosque-depois.jpg" alt="Quiosques: depois" loading="lazy"><span class="evol__rot evol__rot--d">DEPOIS</span></div>
+            </div>
+            <figcaption>Quiosques</figcaption>
+          </figure>
+          <figure class="evol">
+            <div class="evol__par">
+              <div class="evol__foto"><img src="assets/evolucao/agua-antes.jpg" alt="Rede de água: durante" loading="lazy"><span class="evol__rot">DURANTE</span></div>
+              <div class="evol__foto"><img src="assets/evolucao/agua-depois.jpg" alt="Rede de água: concluída" loading="lazy"><span class="evol__rot evol__rot--d">CONCLUÍDA</span></div>
+            </div>
+            <figcaption>Rede de água</figcaption>
+          </figure>
+        </div>
+
+        <div class="obras__cta">
+          <a class="btn btn--primario btn--grande" href="https://harasriosaojose.github.io/news-haras/" target="_blank" rel="noopener">Abrir o News Haras</a>
+          <p class="obras__nota">A revista do cliente, atualizada todos os meses, com fotos e vídeos de cada obra.</p>
         </div>
       </div>
     </section>
