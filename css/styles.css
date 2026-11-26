@@ -999,3 +999,23 @@ html.embed .controles { top: 8px; right: 8px; }
 .obras__cta { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
 .obras__nota { margin: 0; color: var(--texto-suave); max-width: 46ch; }
 @media (max-width: 760px) { .evol-grade { grid-template-columns: 1fr; gap: 20px; } .obras__cta .btn { width: 100%; justify-content: center; } }
+
+/* ===== Modernização 26/11/2026: visita, motivos e fecho ===== */
+.faixa__acoes { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: 16px; }
+.faixa__acoes .faixa__tour { margin-top: 0; }
+.faixa__visita { min-height: 50px; padding: 0 22px; }
+.faixa__visita svg { width: 20px; height: 20px; }
+.faixa__titulo { max-width: 30ch; }
+.motivos { background: var(--marfim); }
+.motivos__grade { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.motivo { background: #fff; border: 1px solid rgba(24, 56, 39, .1); border-radius: 16px; padding: 20px 18px; box-shadow: 0 4px 16px rgba(24, 56, 39, .06); }
+.motivo__n { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: var(--dourado); color: var(--verde); font-weight: 700; font-size: .9rem; }
+.motivo h3 { margin: 12px 0 6px; font-size: 1.14rem; line-height: 1.2; }
+.motivo p { margin: 0; color: var(--texto-suave); font-size: .96rem; }
+.chegar__texto--g { margin: 0 0 14px; font-size: 1.05rem; max-width: 52ch; color: rgba(253, 250, 242, .92); }
+.chegar__acoes { display: flex; flex-direction: column; gap: 12px; min-width: min(100%, 320px); }
+.chegar__acoes .btn { justify-content: center; }
+.chegar__acoes .btn svg { width: 22px; height: 22px; }
+.chegar__zap { margin: 2px 0 0; text-align: center; color: rgba(253, 250, 242, .75); font-size: .92rem; }
+@media (max-width: 980px) { .motivos__grade { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .motivos__grade { grid-template-columns: 1fr; } .faixa__acoes .btn { flex: 1 1 100%; justify-content: center; } }

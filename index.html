@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/styles.css?v=20261126a">
+  <link rel="stylesheet" href="css/styles.css?v=20261126b">
 
   <!-- Planta 3D: Three.js (r160) pelo CDN jsDelivr, sem build. Sem WebGL, ou com ?2d=1, fica o mapa SVG. -->
   <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js" crossorigin>
@@ -59,7 +59,6 @@
       <a href="#mapa">Mapa</a>
       <a href="#guia">Mapa-guia</a>
       <a href="#veja-do-alto">Vídeo 360°</a>
-      <a href="#pronto">Fotos</a>
       <a href="#obras">Obras</a>
       <a href="#como-chegar">Como chegar</a>
     </nav>
@@ -73,13 +72,19 @@
     <section class="faixa" aria-labelledby="hero-titulo">
       <div class="faixa__inner">
         <div class="faixa__texto">
-          <p class="faixa__sobre">Chacreamento · Poções – BA</p>
-          <h1 class="faixa__titulo" id="hero-titulo">Terrenos a partir de 2.000 m² para a sua chácara rural, a menos de dez minutos do centro de Poções.</h1>
-          <p class="faixa__sub">Entrada facilitada e até 140 meses para pagar.</p>
-          <a class="btn btn--dourado faixa__tour" href="tour/">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
-            Faça o passeio virtual pelo Haras
-          </a>
+          <p class="faixa__sobre">Haras Rio São José · Chacreamento rural em Poções, Bahia</p>
+          <h1 class="faixa__titulo" id="hero-titulo">Um novo conceito de morar em Poções: o sossego do campo, a 10 minutos da cidade.</h1>
+          <p class="faixa__sub">Terrenos a partir de 2.000 m² para a sua chácara. Fase final de implantação, últimas unidades. Entrada facilitada e até 140 meses para pagar.</p>
+          <div class="faixa__acoes">
+            <a class="btn btn--whats faixa__visita" href="https://wa.me/5511991468192?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20visita%20ao%20Haras%20Rio%20S%C3%A3o%20Jos%C3%A9." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.3l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8Zm-3.3 4.4c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.2 5 4.4 2.5 1 3 .8 3.5.7.5 0 1.7-.7 2-1.4.2-.7.2-1.2.1-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.2-.7.2l-.9 1.1c-.2.2-.3.2-.6.1a6.8 6.8 0 0 1-3.4-3c-.2-.4 0-.5.2-.7l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.5Z"/></svg>
+              Agende a sua visita
+            </a>
+            <a class="btn btn--dourado faixa__tour" href="tour/">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+              Faça o passeio virtual
+            </a>
+          </div>
         </div>
         <dl class="numeros numeros--faixa" aria-label="Números do chacreamento">
           <div class="numeros__item"><dd id="h-area">—</dd><dt>de área total</dt></div>
@@ -308,6 +313,20 @@
       </div>
     </section>
 
+    <!-- ===================== POR QUE O HARAS ===================== -->
+    <section class="secao motivos" id="por-que" aria-labelledby="motivos-titulo">
+      <div class="secao__inner">
+        <p class="secao__sobre">Por que o Haras</p>
+        <h2 class="secao__titulo" id="motivos-titulo">O campo com o conforto da cidade</h2>
+        <ul class="motivos__grade">
+          <li class="motivo"><span class="motivo__n">1</span><h3>A 10 minutos do centro</h3><p>Perto de tudo o que a cidade oferece, com o silêncio e o céu aberto do campo.</p></li>
+          <li class="motivo"><span class="motivo__n">2</span><h3>Rede de água instalada</h3><p>Poços artesianos, reservatórios e rede de distribuição concluídos.</p></li>
+          <li class="motivo"><span class="motivo__n">3</span><h3>Portaria e área de lazer</h3><p>Portaria nova. Clube-salão de festas e quiosques em fase de acabamento.</p></li>
+          <li class="motivo"><span class="motivo__n">4</span><h3>Mais de 70% vendido</h3><p>Fase final de implantação. Escolha a sua entre as últimas unidades.</p></li>
+        </ul>
+      </div>
+    </section>
+
     <!-- ===================== PLANTA HUMANIZADA (mapa-guia) ===================== -->
     <section class="secao guia" id="guia" aria-labelledby="guia-titulo">
       <div class="secao__inner">
@@ -350,23 +369,6 @@
             <span class="cta-whats__textos"><span class="cta-whats__titulo">Falar com o comercial</span><span class="cta-whats__num">WhatsApp (11) 99146-8192</span></span>
           </a>
           <p class="cta-whats__apoio">Tire dúvidas, confira a unidade que você escolheu e receba a simulação de pagamento.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== O QUE JÁ ESTÁ PRONTO ===================== -->
-    <section class="secao fotos" id="pronto" aria-labelledby="fotos-titulo">
-      <div class="secao__inner">
-        <p class="secao__sobre">Fotos</p>
-        <h2 class="secao__titulo" id="fotos-titulo">Conheça o Haras hoje</h2>
-        <p class="secao__texto">Imagens aéreas do chacreamento e da infraestrutura já executada.</p>
-
-        <div class="galeria" id="galeria-real">
-          <figure class="card-foto"><img src="assets/fotos/aerea-1.jpg" alt="Vista aérea do chacreamento Haras Rio São José" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Vista aérea do chacreamento</figcaption></figure>
-          <figure class="card-foto"><img src="assets/fotos/aerea-2.jpg" alt="Vista aérea da rede elétrica do chacreamento" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Rede elétrica instalada: 215 postes e 13 transformadores</figcaption></figure>
-          <figure class="card-foto"><img src="assets/fotos/aerea-3.jpg" alt="Vista aérea das glebas e ruas" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Glebas e ruas vistas do alto</figcaption></figure>
-          <figure class="card-foto"><img src="assets/fotos/aerea-4.jpg" alt="Vista aérea com a área de preservação ao fundo" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Área de preservação ao fundo</figcaption></figure>
-          <figure class="card-foto"><img src="assets/fotos/aerea-5.jpg" alt="Vista geral do imóvel" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>Vista geral do imóvel</figcaption></figure>
         </div>
       </div>
     </section>
@@ -420,18 +422,25 @@
     <section class="secao chegar" id="como-chegar" aria-labelledby="chegar-titulo">
       <div class="secao__inner chegar__inner">
         <div>
-          <p class="secao__sobre secao__sobre--claro">Localização</p>
-          <h2 class="secao__titulo" id="chegar-titulo">Como chegar</h2>
+          <p class="secao__sobre secao__sobre--claro">Visite o Haras</p>
+          <h2 class="secao__titulo" id="chegar-titulo">Venha conhecer pessoalmente</h2>
+          <p class="chegar__texto chegar__texto--g">Nada substitui pisar na terra e ver com os próprios olhos. Agende a sua visita: a gente recebe você na portaria e mostra as unidades disponíveis.</p>
           <p class="chegar__endereco">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 22s7-6.6 7-12a7 7 0 0 0-14 0c0 5.4 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
             Estrada de Duas Vendas, km 4,5 · Zona Rural · Poções – BA
           </p>
           <p class="chegar__texto">A menos de dez minutos do centro de Poções.</p>
         </div>
-        <a class="btn btn--dourado btn--grande" id="chegar-whats" href="#" target="_blank" rel="noopener noreferrer" hidden>
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.3l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8Zm-3.3 4.4c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.2 5 4.4 2.5 1 3 .8 3.5.7.5 0 1.7-.7 2-1.4.2-.7.2-1.2.1-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.2-.7.2l-.9 1.1c-.2.2-.3.2-.6.1a6.8 6.8 0 0 1-3.4-3c-.2-.4 0-.5.2-.7l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.5Z"/></svg>
-          Falar no WhatsApp
-        </a>
+        <div class="chegar__acoes">
+          <a class="btn btn--whats btn--grande" href="https://wa.me/5511991468192?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20visita%20ao%20Haras%20Rio%20S%C3%A3o%20Jos%C3%A9." target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.3l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8Zm-3.3 4.4c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.2 5 4.4 2.5 1 3 .8 3.5.7.5 0 1.7-.7 2-1.4.2-.7.2-1.2.1-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.2-.7.2l-.9 1.1c-.2.2-.3.2-.6.1a6.8 6.8 0 0 1-3.4-3c-.2-.4 0-.5.2-.7l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.5Z"/></svg>
+            Agendar minha visita
+          </a>
+          <a class="btn btn--dourado btn--grande" href="https://wa.me/5511991468192?text=Ol%C3%A1%21%20Moro%20longe%20e%20quero%20conhecer%20o%20Haras%20Rio%20S%C3%A3o%20Jos%C3%A9%20por%20chamada%20de%20v%C3%ADdeo." target="_blank" rel="noopener noreferrer">
+            Moro longe: quero ver por vídeo
+          </a>
+          <p class="chegar__zap">WhatsApp (11) 99146-8192</p>
+        </div>
       </div>
     </section>
   </main>
