@@ -9,7 +9,7 @@ from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.abspath(os.path.join(HERE, ".."))
 ARQ = os.path.join(RAIZ, "data", "lotes.json"); REG = json.load(open(os.path.join(RAIZ, "data", "registro_34.json"), encoding="utf-8"))
 # status informado pelo Jachson e ainda não lançado na Planilha Mestre (remover quando a planilha for atualizada)
-STATUS_AJUSTE = {"310": "vendido", "438": "vendido"}   # ACADE ct 490 e 491 (dez/2026), ainda não lançados na Planilha Mestre; 110 já lançado (ct 486)
+STATUS_AJUSTE = {}   # status informados e ainda não lançados na Planilha Mestre (310, 438 e 266 lançados em 18/12/2026)
 J = json.load(open(ARQ, encoding="utf-8"))
 if "glebas_planta" not in J: J["glebas_planta"] = J["glebas"]
 J["selos"] = [g["label"] for g in J["glebas_planta"] if isinstance(g.get("label"), list)]
