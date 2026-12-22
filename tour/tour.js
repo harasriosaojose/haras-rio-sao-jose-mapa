@@ -47,7 +47,7 @@ const ICONE_INFO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10.
 
 const ICONE_IR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const ICONE_FOTO = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12.5" r="3.4" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M8 6l1.5-2h5L16 6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>';
-const WHATS = '5511991468192';
+const WHATS = '5577998437761';
 let dados = null, viewer = null, markers = null, atual = -1, trocando = false;
 const passeio = { ativo: false, dir: 1, t: 0, parado: 0, raf: 0 };
 let lotesDados = null, loteSel = null;

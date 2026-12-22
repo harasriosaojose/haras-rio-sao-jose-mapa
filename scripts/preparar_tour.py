@@ -249,7 +249,7 @@ def main():
     print(f"esferas: {len(cenas)} | fotos reais: {len(fotos)}")
     voo_arq = os.path.join(SAIDA, "voo.json")
     voo = json.load(open(voo_arq, encoding="utf-8")) if os.path.exists(voo_arq) else None
-    json.dump({"versao": 2, "whatsapp": "5511991468192", "voo": voo, "cenas": cenas, "fotos": fotos}, open(os.path.join(SAIDA, "cenas.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"versao": 2, "whatsapp": "5577998437761", "voo": voo, "cenas": cenas, "fotos": fotos}, open(os.path.join(SAIDA, "cenas.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("ok:", len(cenas), "cenas")
 
 
